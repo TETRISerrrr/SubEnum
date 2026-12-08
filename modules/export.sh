@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+
 
 run_export() {
     local domain="$1"
