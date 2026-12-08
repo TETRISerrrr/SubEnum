@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+
 
 run_http() {
     local output="$1"
