@@ -1,4 +1,5 @@
-#!/usr/bin/env bash
+
+
 
 run_dns() {
     local domain="$1"
