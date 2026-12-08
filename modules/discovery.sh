@@ -1,4 +1,3 @@
-#!/usr/bin/env bash
 
 run_discovery() {
     local domain="$1"
